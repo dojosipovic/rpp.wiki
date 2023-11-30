@@ -1,5 +1,7 @@
 # 1. O projektu
 Unutar aplikacije Event Buddy postoje dvije uloge: Admin i Moderator. Admin ima sve ovlasti i može dodavati i brisati korisnike, dodjeljivati i oduzimati uloge te upravljati svim dijelovima aplikacije. Moderator manipulira zahtjevima organizatora, sakriva neprimjerene objave i upozorava korisnike o neprimjerenom ponašanju, te dijeli upozorenja ovisno da li je organizator prekršio pravila. 
+
+_Autor: Karlo Mikec_
 # 2. Projektni tim
 
 Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime | Zaduženja
