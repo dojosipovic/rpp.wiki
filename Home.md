@@ -4,9 +4,9 @@ Dobrodošli u Event Buddy, aplikaciju koja povezuje ljubitelje glazbe i dobre za
 
 Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime | Zaduženja
 ------------  | ------------------- | ----- | --------------------- | ---------------------
-Dominik Josipović | djosipovi21@foi.hr | 0016152387 | djosipovi21 | 
-Sebastijan Vinko | svinko21@foi.hr | 0016154724 | svinko21 | 
-Karlo Mikec | kmikec20@foi.hr | 0016151582 | kmikec20 | 
+Dominik Josipović | djosipovi21@foi.hr | 0016152387 | djosipovi21 | F0? - ??? <br> F0? - ??? <br> F0? - ???
+Sebastijan Vinko | svinko21@foi.hr | 0016154724 | svinko21 | F0? - ??? <br> F0? - ??? <br> F0? - ???
+Karlo Mikec | kmikec20@foi.hr | 0016151582 | kmikec20 | F0? - ??? <br> F0? - ??? <br> F0? - ???
 
 _Autor: Sebastijan Vinko_
 
