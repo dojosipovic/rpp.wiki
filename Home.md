@@ -1,4 +1,5 @@
 # 1. O projektu
+Dobrodošli u Event Buddy, aplikaciju koja povezuje ljubitelje glazbe i dobre zabave! Inovativnim pristupom omogućujemo organizatorima događaja da jednostavno oglase svoje koncerte, zabave ili druženja, dok korisnicima pružamo brz i jednostavan uvid u sve aktualne evente. Budite u tijeku s najnovijim party informacijama, otkrijte vrstu događaja koju volite i saznajte koji će vaši prijatelji tamo biti – sve uz pomoć Event Buddy aplikacije. Započnite svoje iskustvo zabave s nama!
 # 2. Projektni tim
 # 3. Plan projekta
 ## 3.1. Metodološki pristup
