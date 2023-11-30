@@ -4,6 +4,8 @@ Dobrodošli u Event Buddy, aplikaciju koja povezuje ljubitelje glazbe i dobre za
 # 3. Plan projekta
 ## 3.1. Metodološki pristup
 Za odabranu metodiku razvoja faznog pristupa u razvoju ove desktop aplikacije odabran je vodopadni model. U savladavanju projekta mora se napraviti cijela dokumentacija kako bi se moglo prijeći na implementaciju programskog rješenja te iz tog razloga najbolje je da se svaka faza odvija jedna za drugom u čemu će najkorisniji biti upravo vodopadni model u kojem će svaki član tima doprinijeti dijelu razvoja svake faze.
+
+_Autor: Dominik Josipović_
 ## 3.2. Terminski plan projekta
 ## 3.3. Zaduženja članova tima
 ## 3.4. Izračun troškova
