@@ -6,9 +6,9 @@ _Autor: Karlo Mikec_
 
 Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime | Zaduženja
 ------------  | ------------------- | ----- | --------------------- | ---------------------
-Dominik Josipović | djosipovi21@foi.hr | 0016152387 | djosipovi21 | F0? - ??? <br> F0? - ??? <br> F0? - ???
-Sebastijan Vinko | svinko21@foi.hr | 0016154724 | svinko21 | F0? - ??? <br> F0? - ??? <br> F0? - ???
-Karlo Mikec | kmikec20@foi.hr | 0016151582 | kmikec20 | F0? - ??? <br> F0? - ??? <br> F0? - ???
+Dominik Josipović | djosipovi21@foi.hr | 0016152387 | djosipovi21 | F02 - Pregledavanje događaja <br> F03 - Upravljanje događajem <br> F05 - Izmjena podataka događaja
+Sebastijan Vinko | svinko21@foi.hr | 0016154724 | svinko21 | F04 - Nadziranje zajednice <br> F06 - Upravljanje korisnicima i zahtjevima <br> F07 - Generiranje izvještaja
+Karlo Mikec | kmikec20@foi.hr | 0016151582 | kmikec20 | F01 - Upravljanje korisničkim računom  <br> F08 - Mogućnost izmjena tema aplikacije (tamna/svijetla) i jezika (hrvatski/engleski) <br> F09 - Upravljanje kategorijama 
 
 _Autor: Sebastijan Vinko_
 
