@@ -36,9 +36,9 @@ Troškovi razvoja Event Buddy aplikacije obuhvaćaju nekoliko različitih katego
 2. Dizajn softverske - Za planiranje i oblikovanje softverske arhitekture predviđeno je ukupno 30 sata.
 3. Dizajn korisničkog sučelja .  Za izradu samog korisničkog sučelja i korisničkog iskustva predviđeno je 20 sati.
 4. Implementacija programskog rješenja - Za implementaciju softverskog rješenja predviđeno je 200 sati.
-5. Testiranje proizvoda -  Za testranje gotovog proizvoda predviđeno je 15 sati. 
+5. Testiranje proizvoda -  Za testiranje gotovog proizvoda predviđeno je 15 sati. 
 
-Ukupno vrijeme koje iziskuju spomenute faze razvoja predviđeno je na 290 sati, uz fiksnu cijenu satnice od 16€/h, cijelokupni trošak izrade aplikacije iznosi 4640€ bez uračunatog PDV-a.
+Ukupno vrijeme koje iziskuju spomenute faze razvoja predviđeno je na 290 sati, uz fiksnu cijenu satnice od 16€/h, cjelokupni trošak izrade aplikacije iznosi 4640€ bez uračunatog PDV-a.
 Cijena s PDV-om iznosi 5800€.
 
 _Autor: [Svi članovi]_
