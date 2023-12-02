@@ -46,3 +46,11 @@ _Autor: [Svi članovi]_
 ## 3.5. Ponuda naručitelju
 # 4. Izvješća o provedbi
 # 5. Speficikacija korisničkih/softverskih zahtjeva
+## 5.3 Funkcionalni zahtjevi
+Identifikator|F02
+:--------    |:--------
+**Zahtjev** | Pregledavanje događaja
+**Obrazloženje** | Sve događaje koji su u bazi podataka korisnik će moći pregledavati. Kako bi se olakšalo pregledavanje događaja, korisniku će biti omogućeno pretraživanje događaja prema nazivu što će biti omogućeno na način da korisnik može unijeti naziv događaja u tekstualno polje nakon čega mora pritisnuti gumb "Pretraži" prilikom čega će mu biti prikazani samo oni događaji koji u svojem nazivu sadrže unos koji je korisnik napravio. Događaji će moći biti i filtrirani prema datumu odvijanja, vremenu početka te mjestu odvijanja. Prilikom odabira datuma i vremena odvijanja korisnik će imati ponuđeni odabir na koji može kliknuti prilikom čega će mu se prikazati odabir datuma i vremena koji zatim unosi ili odabire preko grafičkog sučelja. Za filtriranje događaja prema mjestu odvijanja korisnik ima polje gdje će moći odabrati mjesto iz padajućeg izbornika u kojem će se nalaziti samo ona mjesta za koja postoje neki događaji te će se odabirom nekog od izbora prikazati korisniku samo oni događaji koji za mjesto odvijanja imaju odabrano mjesto.
+**Način provjere** | Korisnik se prijavljuje u sustav i vidi popis svih događaja u sustavu kao i opcije za filtriranje i pretraživanje. Unosom teksta za pretražiti i klikom na gumb "Pretraži" pokazuju mu se samo oni događaji koji sadrže tekst u svojem nazivu. Odabirom datuma i vremena početka pokazuju se događaji koji datum i vrijeme početka imaju nakon odabranog unosa. Odabirom mjesta održavanja prikazuju se događaji koji imaju mjesto održavanja ono koje je odabrano od strane korisnika.
+**Prioritet [1-5]** | 5
+**Izvor** | Članovi tima
