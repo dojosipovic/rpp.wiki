@@ -85,9 +85,9 @@ _Autor: Dominik Josipović_
 Identifikator|F04
 :--------    |:--------
 **Zahtjev** | Nadziranje zajednice
-**Obrazloženje** | ???
-**Način provjere** |
-**Prioritet [1-5]** | ???
+**Obrazloženje** | Prilikom pregledavanja detalja događaja specifičnog događaja odabranog iz liste događaja, ako korisnik utvrdi da je gledani događaj neprikladan ili ako krši pravila zajednice. Korisnik može odabrati opciju "Sakrij događaj" što otvara dialog gdje se pojavljuju gumbi "Sakrij događaj sa slanjem upozorenja", "Makni ulogu organizatora" te "Odustani od sakrivanja". Odabirom "Sakrij događaj sa slanjem upozorenja" korisnik sakriva događaj od korisnika mobilne aplikacije (običnog korisnika te organizatora). Kod sakrivanja događaja korisnik izdaje upozorenje organizatoru. Kod prvog upozorenja organizator dobiva poruku o kršenju pravila, a kod drugog upozorenja organizatoru će se oduzeti uloga organizatora. Ukoliko se utvrdi da organizator ne zaslužuje svoju ulogu ili ako je prekršaj bio na većoj razini korisnik ima pravo odmah mu oduzeti ulogu organizatora pritiskom na gumb "Makni ulogu organizatora" što također sakriva sve događaje organizatora od korisnika mobilne aplikacije. 
+**Način provjere** | Korisnik pregledava događaje odabire željenog te odabire gumb "Sakrij događaj" koji otvara dialog sa 3 gumba. Pritiskom na gumb "Sakrij događaj sa slanjem upozorenja" događaj se sakriva od korisnika aplikacije i organizator dobiva poruku upozorenja. Korisnik zatim pregledava drugi događaj od prijašnjeg organizatora i odabire opciju "Sakrij događaj" i opet odabire gumb "Sakrij događaj sa slanjem upozorenja" koji sakriva događaj i šalje posljednje upozorenje administratoru te mu se makiva uloga organizatora. Korisnik zatim odabire događaj koji nije od prijašnjeg organizatora i odabire gumb "Sakrij događaj", ali sada će odabrati gumb "Makni ulogu organizatora" koji će sakriti sve događaje odabranog organizatora i maknuti mu ulogu. Korisnik zatim odabire događaj i odabire opciju "Sakrij događaj" gdje odabire gumb "Odustani od sakrivanja" gdje se makiva dialog.
+**Prioritet [1-5]** | 3
 **Izvor** | Članovi tima
 
 _Autor: Sebastijan Vinko_
