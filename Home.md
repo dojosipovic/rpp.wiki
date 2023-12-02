@@ -121,3 +121,6 @@ Identifikator|F07
 **Izvor** | Članovi tima
 
 _Autor: Sebastijan Vinko_
+
+# 6. Dizajn softverskog sustava
+## 6.# Funckionalnost #
