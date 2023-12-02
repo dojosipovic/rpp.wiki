@@ -44,6 +44,13 @@ Cijena s PDV-om iznosi 5800€.
 _Autor: [Svi članovi]_
 
 ## 3.5. Ponuda naručitelju
+Naručitelj Event Buddy softvera je tvrtka FiestaEvents koja je jedna od vodećih regionalnih tvrtki za oglašavanje informacija o “live entertainment” događanjima. 
+
+Naručitelju je potrebna aplikacija putem koje na jednom mjestu može upravljat svim ulogama i na jednostavan i brz način omogućiti objavljivanje novih događaja i širenje informacija među korisnicima.
+FiestaEvents posluje u više država Europe, te će joj ovaj softver znatno olakšati daljnje poslovanje.
+Cijena edukacije korištenja softvera nije uračunata u cijenu.
+
+Ponuda naručitelju: [Ponuda naručitelju PDF](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/e6f357cc0e60fcdc3ddcb52f71593d445e1cf42f/Documentation/ponuda_narucitelju.pdf)
 # 4. Izvješća o provedbi
 # 5. Speficikacija korisničkih/softverskih zahtjeva
 ## 5.3 Funkcionalni zahtjevi
