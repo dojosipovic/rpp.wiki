@@ -53,6 +53,46 @@ Cijena edukacije korištenja softvera nije uračunata u cijenu.
 Ponuda naručitelju: [Ponuda naručitelju PDF](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/e6f357cc0e60fcdc3ddcb52f71593d445e1cf42f/Documentation/ponuda_narucitelju.pdf)
 # 4. Izvješća o provedbi
 # 5. Speficikacija korisničkih/softverskih zahtjeva
+## 5.1 Uvod
+### 5.1.1 Svrha
+### 5.1.2 Opseg
+### 5.1.3 Definicije, akronimi, skraćenice
+### 5.1.4 Reference
+### 5.1.5 Struktura dokumenta
+## 5.2 Općeniti opis
+### 5.2.1 Perspektiva proizvoda
+### 5.2.2 Funkcije proizvoda
+### 5.2.3 Karakteristike korisnika
+### 5.2.4 Ograničenja
+### 5.2.5 Pretpostavke i ovisnosti
+**Hoće li se programsko rješenje nadograđivati ovisno o budućim zahtjevima korisnika?**
+
+_Programsko rješenje izrađeno je prema zahtjevima u sklopu zadaće kolegija Razvoj programskih proizvoda Fakulteta organizacije i Informatike te nije planirano nadograđivati ovo programsko rješenje u budućnosti._
+
+**Hoće li programsko rješenje biti otvoreno za promjene ili izmjene?**
+
+_Programsko rješenje napravljeno je principima OOP te na višeslojnoj arhitekturi koja je otvorena za promjene._
+
+**Hoće li programsko rješenje raditi ako se promijeni baza podataka sustava?**
+
+_Ukoliko baza podataka bude istog modela kao i sadašnja, programsko rješenje će funkcionirati, no ukoliko se dizajn nove baze razlikuje od sadašnjeg, programsko rješenje neće moći ispravno raditi._
+
+**Hoće li se programsko rješenje prilagođavati najnovijim verzijama softverskog alata?**
+
+_Programsko rješenje izrađeno je krajem 2023. godine u sklopu zadaće na kolegiju i nije planirano da će programsko rješenje najnovije verzije softverskog alata u kojem je napravljeno._
+
+**Hoće li programsko rješenje pratiti nove standarde i tehnološke inovacije?**
+
+_Nije planirano da programsko rješenje prati najnovije tehnološke standarde i inovacije._
+
+**Hoće li programsko rješenje imati sigurnosne zakrpe u ranjivosti podataka ukoliko se pojave?**
+
+_Ukoliko se naknadno pojave ranjivosti podataka sustava nije planirano raditi sigurnosne zakrpe u budućnosti._
+
+**Hoće li programsko rješenje pratiti zakonske promjene u zaštiti podataka?**
+
+_Nije planirano da programsko rješenje prati zakonske promjene koje su u domenu zaštite podataka._
+### 5.2.6 Ostalo
 ## 5.3 Funkcionalni zahtjevi
 Identifikator|F0
 :--------    |:--------
@@ -122,5 +162,14 @@ Identifikator|F07
 
 _Autor: Sebastijan Vinko_
 
+## 5.4 Nefunkcionalni zahtjevi
+### 5.4.1 Izgled softvera
+### 5.4.2 Upotrebljivost softvera
+### 5.4.3 Performanse softvera
+### 5.4.4 Izvođenje softvera i okruženje
+### 5.4.5 Sigurnost i privatnost
+
+## 5.5 Skice zaslona
+
 # 6. Dizajn softverskog sustava
-## 6.# Funckionalnost #
+## 6.# Funckionalnost 00
