@@ -164,6 +164,9 @@ _Autor: Sebastijan Vinko_
 
 ## 5.4 Nefunkcionalni zahtjevi
 ### 5.4.1 Izgled softvera
+ - NF01 - Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja (Metrika: pokretanje i korištenje aplikacije)
+ - NF02 - Sustav će pratiti formalan stil grafičkog sučelja. (Metrika: analiza grafičkog sučelja aplikacije)
+ - NF03 - Sustav će ponuditi mehanizme koji će smanjiti mogućnost grešaka prilikom odabira (Metrika: korištenje padajućih izbornika)
 ### 5.4.2 Upotrebljivost softvera
 ### 5.4.3 Performanse softvera
 ### 5.4.4 Izvođenje softvera i okruženje
