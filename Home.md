@@ -82,6 +82,15 @@ Identifikator|F03
 
 _Autor: Dominik Josipović_
 
+Identifikator|F04
+:--------    |:--------
+**Zahtjev** | Nadziranje zajednice
+**Obrazloženje** | ???
+**Prioritet [1-5]** | ???
+**Izvor** | Članovi tima
+
+_Autor: Sebastijan Vinko_
+
 Identifikator|F05
 :--------    |:--------
 **Zahtjev** | Izmjena podataka događaja
@@ -91,3 +100,21 @@ Identifikator|F05
 **Izvor** | Članovi tima
 
 _Autor: Dominik Josipović_
+
+Identifikator|F06
+:--------    |:--------
+**Zahtjev** | Upravljanje korisnicima i zahtjevima
+**Obrazloženje** | ???
+**Prioritet [1-5]** | ???
+**Izvor** | Članovi tima
+
+_Autor: Sebastijan Vinko_
+
+Identifikator|F07
+:--------    |:--------
+**Zahtjev** | Generiranje izvještaja	
+**Obrazloženje** | ???
+**Prioritet [1-5]** | ???
+**Izvor** | Članovi tima
+
+_Autor: Sebastijan Vinko_
