@@ -81,3 +81,13 @@ Identifikator|F03
 **Izvor** | Članovi tima
 
 _Autor: Dominik Josipović_
+
+Identifikator|F05
+:--------    |:--------
+**Zahtjev** | Izmjena podataka događaja
+**Obrazloženje** | Administrator prilikom pregledavanja događaja može izmijeniti podatke o bilo kojem događaju u sustavu. U prikazanim događajima administrator odabire opciju "Izmjeni podatke" nad odabranim događajem. Odabire događaj tako da klikne na događaj nad kojim želi napraviti izmjene. Odabirom opcije "Izmjeni podatke" otvara mu se novi prozor u kojem vidi podatke o događaju - naziv, opis, mjesto, datum i vrijeme održavanja te kategoriju događaja. Navedene podatke administrator može promijeniti na način da naziv, opis i mjesto upisuje u tekstualnom obliku, a datum i vrijeme odabire preko grafičkog sučelja ili ručno upisuje u polje predviđeno za tu namjenu. Po završetku izmjene podataka o događaju administrator sprema promjene klikom na gumb "Spremi" prilikom čega se ažuriraju podaci događaja ili odustaje od promjena klikom na gumb "Odustani" pri čemu se izmijenjeni podaci ne spremaju. Administrator kao najviša razina razina u hijerarhiji korisnika ima mogućnost brisanja događaja iz sustava na način da se događaj obriše iz baze podataka. Prilikom pregledavanja događaja administrator ima opciju "Obriši događaj". Opcija "Obriši događaj" nalazi se uz opcije gdje se smjestila opcija "Izmjeni podatke" te odabirom opcije za brisanje briše kompletan događaj iz sustava.
+**Način provjere** | Administrator pregledava događaje u sustavu i odabire željeni događaj na kojem želi promijeniti podatke. Odabirom opcije "Izmjeni podatke" otvara mu se novi prozor u kojem vidi podatke o odabranom događaju koje može mijenjati. Dovršetkom izmjene podataka ako želi spremiti promjene odabire opciju "Spremi" te u listi događaja vidi događaj i podatke koje su izmijenjeni. Ako administrator ne želi pohraniti promjene, odabire opciju "Odustani" koja zatvara prozor izmjena podataka te događaj ostaje nepromijenjen. Odabirom opcije "Obriši događaj" administrator briše trenutno odabrani događaj nakon čega više nije vidljiv u sustavu.
+**Prioritet [1-5]** | 4
+**Izvor** | Članovi tima
+
+_Autor: Dominik Josipović_
