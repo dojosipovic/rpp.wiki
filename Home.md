@@ -54,3 +54,5 @@ Identifikator|F02
 **Način provjere** | Korisnik se prijavljuje u sustav i vidi popis svih događaja u sustavu kao i opcije za filtriranje i pretraživanje. Unosom teksta za pretražiti i klikom na gumb "Pretraži" pokazuju mu se samo oni događaji koji sadrže tekst u svojem nazivu. Odabirom datuma i vremena početka pokazuju se događaji koji datum i vrijeme početka imaju nakon odabranog unosa. Odabirom mjesta održavanja prikazuju se događaji koji imaju mjesto održavanja ono koje je odabrano od strane korisnika.
 **Prioritet [1-5]** | 5
 **Izvor** | Članovi tima
+
+_Autor: Dominik Josipović_
