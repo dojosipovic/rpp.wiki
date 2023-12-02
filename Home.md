@@ -86,6 +86,7 @@ Identifikator|F04
 :--------    |:--------
 **Zahtjev** | Nadziranje zajednice
 **Obrazloženje** | ???
+**Način provjere** |
 **Prioritet [1-5]** | ???
 **Izvor** | Članovi tima
 
@@ -105,6 +106,7 @@ Identifikator|F06
 :--------    |:--------
 **Zahtjev** | Upravljanje korisnicima i zahtjevima
 **Obrazloženje** | ???
+**Način provjere** |
 **Prioritet [1-5]** | ???
 **Izvor** | Članovi tima
 
@@ -114,6 +116,7 @@ Identifikator|F07
 :--------    |:--------
 **Zahtjev** | Generiranje izvještaja	
 **Obrazloženje** | ???
+**Način provjere** |
 **Prioritet [1-5]** | ???
 **Izvor** | Članovi tima
 
