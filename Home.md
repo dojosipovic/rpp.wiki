@@ -310,6 +310,11 @@ _Autor: Karlo Mikec_
 _Autor: Karlo Mikec_
 
 # 6. Dizajn softverskog sustava
+![Dijagram slučaja korištenja](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/Dijagram%20slučaja%20korištenja.png)
+
+![Dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/Dijagram%20klasa.png)
+
+![Era model]()
 
 ## 6.1 Funckionalnost 01 - Upravljanje korisničkim računom
 
