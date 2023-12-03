@@ -262,6 +262,43 @@ _Author: Karlo Mikec_
 
 _Author: Karlo Mikec_
 
+## 6.2 Funckionalnost 02 - Pregledavanje događaja
+
+### 6.2.1 Dijagram slučaja korištenja
+![F02 - dijagram slučaja korištenja](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Dominik%20Josipovic%20-%20dijagrami/F02/F02_use_case.drawio.png)
+
+_Autor: Dominik Josipović_
+### 6.2.2 Dijagram aktivnosti
+![F02 - dijagram aktivnosti](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Dominik%20Josipovic%20-%20dijagrami/F02/Dijagram_aktivnosti.jpg)
+
+_Autor: Dominik Josipović_
+### 6.2.3 Dijagram klasa
+![F02 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Dominik%20Josipovic%20-%20dijagrami/F02/Dijagram_klasa.jpg)
+
+_Autor: Dominik Josipović_
+### 6.2.4 Era model
+![F02 - era model](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Dominik%20Josipovic%20-%20dijagrami/F02/ERA.jpg)
+
+_Autor: Dominik Josipović_
+
+## 6.3 Funckionalnost 03 - Upravljanje događajem
+
+### 6.3.1 Dijagram slučaja korištenja
+![F03 - dijagram slučaja korištenja](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Dominik%20Josipovic%20-%20dijagrami/F03/F03_use_case.drawio.png)
+
+_Autor: Dominik Josipović_
+### 6.3.2 Dijagram slijeda
+![F03 - dijagram aktivnosti](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Dominik%20Josipovic%20-%20dijagrami/F03/Dijagram_slijeda.jpg)
+
+_Autor: Dominik Josipović_
+### 6.3.3 Dijagram klasa
+![F03 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Dominik%20Josipovic%20-%20dijagrami/F03/Dijagram_klasa.jpg)
+
+_Autor: Dominik Josipović_
+### 6.3.4 Era model
+![F02 - era model](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Dominik%20Josipovic%20-%20dijagrami/F03/ERA.jpg)
+
+_Autor: Dominik Josipović_
 
 ## 6.4 Funckionalnost 04 - Nadziranje zajednice
 
