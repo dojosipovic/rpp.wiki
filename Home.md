@@ -259,3 +259,22 @@ _Autor: Sebastijan Vinko_
 ![F04 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F04/F04-%20era%20model.png)
 
 _Autor: Sebastijan Vinko_
+
+## 6.6 Funckionalnost 06 - Upravljanje korisnicima i zahtjevima
+
+### 6.6.1 Dijagram slučaja korištenja
+![F06 - dijagram slučaja korištenja](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F06/F06%20-%20usecase%20dijagram.png)
+
+_Autor: Sebastijan Vinko_
+### 6.6.2 Dijagram slijeda
+![F06 - dijagram slijeda](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F06/F06%20-%20dijagram%20slijeda.png)
+
+_Autor: Sebastijan Vinko_
+### 6.6.3 Dijagram klasa
+![F06 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F06/F06%20-%20dijagram%20klasa.png)
+
+_Autor: Sebastijan Vinko_
+### 6.6.4 Era model
+![F06 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F06/F06-%20era%20model.png)
+
+_Autor: Sebastijan Vinko_
