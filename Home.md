@@ -51,23 +51,51 @@ FiestaEvents posluje u više država Europe, te će joj ovaj softver znatno olak
 Cijena edukacije korištenja softvera nije uračunata u cijenu.
 
 Ponuda naručitelju: [Ponuda naručitelju PDF](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/e6f357cc0e60fcdc3ddcb52f71593d445e1cf42f/Documentation/ponuda_narucitelju.pdf)
+
+_Autor: [Karlo Mikec]_
+
 # 4. Izvješća o provedbi
 # 5. Speficikacija korisničkih/softverskih zahtjeva
 ## 5.1 Uvod
 ### 5.1.1 Svrha
+Ovaj dokument sadrži  potpunu specifikaciju zahtjeva Event Buddy aplikacije. Dokument je prvenstveno namijenjen korisnicima aplikacije, prvenstveno korisnicima koji će obnašati ulogu administratora i moderatora, dok uvelike je i glavna okosnica programerima i arhitektima softvera koji prema svim kreiranim zahtjevima moraju osmisliti kako uspješno implementirati ovaj softver. Testerima će biti od velike pomoći kod testiranja softvera, da li ispunjava sve korisničke zahtjeve i da li postoje značajna odstupanja od propisanih normi.
+
+_Autor: [Karlo Mikec]_
+
 ### 5.1.2 Opseg
+Mobilna aplikacija Event Buddy dostupna je široj publici i omogućuje oglašavanje i kreiranje događaja od strane organizatora. Ovdje organizatori su otvorene ruke i mogu kreirati događaje kako god oni to požele. Kako bi se smanjio rizik od neprimjerenih objava, širenja govora mržnje i sličnih neetičkih radnji, pojavila se potreba za softverom 
+gdje će se moći pratiti tko je što objavio, te kakav sadržaj je objavio.
+
+Ideja rješenja ovog problema nastala je uvođenjem dvije uloge: Admin i Moderator. Oni će imati uvid u cjelokupan popis korisnika aplikacije, prema kreiranom zahtjevu moći će dodjeljivati / oduzimati uloge korisnicima. Prije nego određeni događaj bude kreiran i javno objavljen, Moderator će ga moći pregledati, provjeriti jesu li sve informacije valjanje i odobriti zahtjev za kreiranjem događaja. Uz sve navedeno Admin ima ovlasti trajnog brisanja događaja i uklanjanja korisnika iz aplikacije, ako dođe do potrebe za time. Na ovaj način nastoji se povećati kvaliteta sadržaja koji se kreira i objavljuje u aplikaciji.
+
+_Autor: [Karlo Mikec]_
+
 ### 5.1.3 Definicije, akronimi, skraćenice
 ### 5.1.4 Reference
 ### 5.1.5 Struktura dokumenta
 ## 5.2 Općeniti opis
 ### 5.2.1 Perspektiva proizvoda
+Event Buddy je programsko rješenje koje dolazi u obliku mobilne i desktop aplikacije. Mobilna aplikacija obrađena je u sklopu kolegija Razvoj aplikacija za mobilne i pametne uređaje, dok se ova dokumentacija fokusira na razvoju desktop aplikacije. Sustav koristi jednu zajedničku bazu podataka s kojom komuniciraju mobilna i desktop aplikacija. Softversko rješenje omogućuje svim korisnicima da pregledavaju objave. Moderator ima nešto veće ovlasti i njegova uloga je da pregleda objavu, može ju izmijeniti i učiniti nedostupnom za korisnike ukoliko objava krši neko od pravila. Admin ima apsolutne ovlasti, vidi popis svih korisnika aplikacije, može brisati i mijenajti objave te može uklanjati korisnike iz aplikacije.
+Dodatna hardverska oprema nije predviđena za korištenje ovog softverskog rješenja. 
+
+_Autor: [Karlo Mikec]_
+
 ### 5.2.2 Funkcije proizvoda
 Programsko rješenje EventBuddy imati će sljedeće funkcije:
  - Pregledavanje događaja _(Autor: Dominik Josipović)_
  - Izbacivanje sudionika s događaja te obustavljanje događaja _(Autor: Dominik Josipović)_
  - Izmjena podataka događaja _(Autor: Dominik Josipović)_
 ### 5.2.3 Karakteristike korisnika
+U ovom programskom rješenju postoje dvije vrste korisnika: Administrator i moderator. Administrator ima ovlasti za dodjelu i promjenu uloga drugim korisnicima. Također, može brisati objave koje smatra neprikladnima, neovisno o tome tko ih je objavio. Ako je potrebno može ukloniti korisnike iz sustava.
+Moderator ima pristup pregledu svih objava u sustavu. To uključuje praćenje svih novih objava i pregledavanje postojećih. Moderator može uređivati objave, što uključuje dodavanje informacija, ispravak grešaka ili brisanje neprimjerenih informacija. Ako moderator primijeti da je neka informacija neprikladna, može ju sakriti kako bi ju učinio nedostupnom drugim korisnicima. Obje uloge mogu pregledavati listu korisnika kako bi pratili aktivnosti u zajednici.
+
+_Autor: [Karlo Mikec]_
+
 ### 5.2.4 Ograničenja
+Kako bi se ova aplikacija mogla koristiti potrebno je računalo s Windows operacijskim sustavom. Hardverske specifikacije današnjih računala sasvim su dovoljne za izvedbu Event Buddy aplikacije te nisu potrebne dodatne hardverske modifikacije računala. Važno je skrenuti pažnju na GDPR, jer aplikacija prikuplja i obrađuje podatke korisnika, stoga treba poštivati GDPR odredbu o zaštiti privatnosti i sigurnosti podataka. Nije potrebno uvoditi dodatna ograničenja za rad s aplikacijom.
+
+_Autor: [Karlo Mikec]_
+
 ### 5.2.5 Pretpostavke i ovisnosti
 **Hoće li se programsko rješenje nadograđivati ovisno o budućim zahtjevima korisnika?**
 
@@ -107,6 +135,16 @@ Identifikator|F0
 **Način provjere** | 
 **Prioritet [1-5]** | 
 **Izvor** | Članovi tima
+
+Identifikator|F1
+:--------    |:--------
+**Zahtjev** | Upravljanje korisničkim računom
+**Obrazloženje** | Kako bi mogao pristupiti aplikaciji korisnik se mora prvo logirati na način da unese korisničko ime lozinku. Ako su podaci za prijavu točni, korisniku se prikazuje početni zaslon. Na početnom zaslonu nalazi se gumb profil na koji kad se pritisne vodi nas na novi zaslon gdje prijavljeni korisnik vidi svoje podatke i može ih promijeniti. Korisniku je omogućeno da promijeni svoju lozinku i da obriše svoj korisnički račun, nakon čega se brišu svi njegovi podaci i nema više pristup funkcionalnostima aplikacije.
+**Način provjere** | Kod prijave u aplikaciju korisnik unosi svoje korisničko ime i lozinku, ako su uneseni podaci ispravni korisniku se prikazuje početni zaslon, u protivnom korisnik ne može pristupiti aplikaciji. U dijelu Profil, korisnik može promijeniti svoju staru lozinu. Promjena se vrši na način da se upiše stara lozinka, te da se upiše nova lozinka i zatim se još jednom upiše nova lozinka. Pritiskom na gumb Spremi, spremaju se novi podaci o korisniku. Korisnik također može izbrisati svoj račun pritiskom na gumb obriši račun nakon čega se brišu svi podaci o korisniku i korisnika se preusmjerava na zaslon za prijavu u aplikaciju.
+**Prioritet [1-5]** | 2
+**Izvor** | Članovi tima
+
+_Autor: Karlo Mikec_
 
 Identifikator|F02
 :--------    |:--------
@@ -167,6 +205,26 @@ Identifikator|F07
 **Izvor** | Članovi tima
 
 _Autor: Sebastijan Vinko_
+
+Identifikator|F8
+:--------    |:--------
+**Zahtjev** | Mogućnost izmjena tema aplikacije (tamna/svjetla) i jezika (hrvatski/engleski)
+**Obrazloženje** | Korisniku je omogućen izbor između tamne i svijetle teme što pruža dodatnu personalizaciju sučelja. Tamna tema često smanjuje odbljesak i naprezanje očiju, posebno u uvjetima slabog osvjetljenja. S druge strane, svjetla tema može biti prikladna u dobro osvijetljenim okruženjima. Važno je osigurati da odabrana tema bude estetski ugodna i funkcionalna, čime se poboljšava ukupno korisničko iskustvo. Mogućnost promjene jezika unutar aplikacije pridonosi pristupačnosti za korisnike koji govore različite jezike. Poboljšava korisničko iskustvo te može privući širu međunarodnu populaciju.
+**Način provjere** | Unutar dijela Profil nalazi se padajući izbornik s popisom jezika gdje korisnik može odabrati koji jezik mu odgovara. Kad odabere jezik dijelovi aplikacije prevedu se na označeni jezik. Također na istom zaslonu nalaze se gumbovi Dark i Light. Kad se pritisne gumb Dark cijela aplikacija promijeni se u tamniji način, kad se pritisne Light aplikacija se promijeni u svijetli način prikaza.
+**Prioritet [1-5]** | 3
+**Izvor** | Članovi tima
+
+_Autor: Karlo Mikec_
+
+Identifikator|F9
+:--------    |:--------
+**Zahtjev** | Upravljanje kategorijama
+**Obrazloženje** | Organizatori imaju ovlasti za dodavanje novih kategorija događaja u sustav. Proces dodavanja uključuje unos naziva i opisa nove kategorije. Administratori primaju obavijesti o novim zahtjevima za dodavanje kategorija. Mogu pregledati detalje o novoj kategoriji, te na temelju toga odlučuju hoće li odobriti ili odbiti zahtjev za novom kategorijom. Ako je zahtjev odobren, nova kategorija dodaje se u popis postojećih kategorija događaja. Ako je zahtjev odbijen, organizator će dobiti obavijest o odbijanju s pojašnjenjem. Čak i nakon što je zahtjev odobren, administrator ima mogućnost urediti naziv ili opis kategorije ako smatra da je potrebno.
+**Način provjere** | Pritiskom na gumb Kategorije otvara se zaslon gdje su prikazane sve kreirane kategorije. Pritiskom na bilo koju od njih administrator ima mogućnost uređivanja te obavijesti. Na zaslonu gdje su prikazane sve postojeće kategorije nalazi se gumb Zahtjevi, na koji kad se pritisne otvara nam se zaslon sa zahtjevima za novim kategorijama koje je potrebno prihvatiti od strane administratora. Također moguće je detaljno pregledati zahtjev i urediti ga ako je potrebno.
+**Prioritet [1-5]** | 3
+**Izvor** | Članovi tima
+
+_Autor: Karlo Mikec_
 
 ## 5.4 Nefunkcionalni zahtjevi
 ### 5.4.1 Izgled softvera
