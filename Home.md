@@ -238,8 +238,55 @@ _Autor: Sebastijan Vinko_
 
 ## 5.5 Skice zaslona
 
+### 5.5.1 Prijava
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/Login.png)
+
+### 5.5.2 Dodatni dijalozi
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/dodatni_dijalozi.png)
+
+### 5.5.3 Uređivanje korisnika od strane admina
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/edit_korisnik_admin.png)
+
+### 5.5.4 Uređivanje korisnika od strane moderatora
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/edit_korisnik_moderator.png)
+
+### 5.5.5 Izmjena događaja
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/izmjena_dogadaj.png)
+
+### 5.5.6 Prikaz korisnika i zahtjeva za organizatore
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/korisnici_zahtjevi_org.png)
+
+### 5.5.7 Početna administrator
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/pocetna_admin.png)
+
+### 5.5.8 Početna moderator
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/pocetna_moderator.png)
+
+### 5.5.9 Profil
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/profil.png)
+
+### 5.5.10 Sudionici događaja
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/sudionici_dogadaj.png)
+
+### 5.5.11 Prikaz kategorija
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/prikaz_kategorije.png)
+
+### 5.5.12 Zahtjevi za nove kategorije
+
+![Skica](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/zahtjevi_kategorije.png)
+
 # 6. Dizajn softverskog sustava
-## 6.# Funckionalnost 00
 
 ## 6.1 Funckionalnost 01 - Upravljanje korisničkim računom
 
