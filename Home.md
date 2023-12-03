@@ -259,7 +259,3 @@ _Autor: Sebastijan Vinko_
 ![F04 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F04/F04-%20era%20model.png)
 
 _Autor: Sebastijan Vinko_
-
-
-
-
