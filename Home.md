@@ -92,6 +92,8 @@ _Ukoliko se naknadno pojave ranjivosti podataka sustava nije planirano raditi si
 **Hoće li programsko rješenje pratiti zakonske promjene u zaštiti podataka?**
 
 _Nije planirano da programsko rješenje prati zakonske promjene koje su u domenu zaštite podataka._
+
+_Autor: Dominik Josipović_
 ### 5.2.6 Ostalo
 ## 5.3 Funkcionalni zahtjevi
 Identifikator|F0
@@ -167,6 +169,8 @@ _Autor: Sebastijan Vinko_
  - NF01 - Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja (Metrika: pokretanje i korištenje aplikacije)
  - NF02 - Sustav će pratiti formalan stil grafičkog sučelja. (Metrika: analiza grafičkog sučelja aplikacije)
  - NF03 - Sustav će ponuditi mehanizme koji će smanjiti mogućnost grešaka prilikom odabira (Metrika: korištenje padajućih izbornika)
+
+_Autor: Dominik Josipović_
 ### 5.4.2 Upotrebljivost softvera
 Funkcionalnost F08 predstavlja ključnu značajku programa Event Buddy koja omogućuje podršku za dva jezika, "Hrvatski" i "Engleski", čime se proširuje dostupnost aplikacije na različite korisničke skupine. Višejezičnost pojačava pristupačnost i korisničko iskustvo, omogućavajući korisnicima da biraju jezik koji im najbolje odgovara.
 
