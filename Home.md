@@ -155,9 +155,9 @@ _Autor: Sebastijan Vinko_
 Identifikator|F07
 :--------    |:--------
 **Zahtjev** | Generiranje izvještaja	
-**Obrazloženje** | ???
-**Način provjere** |
-**Prioritet [1-5]** | ???
+**Obrazloženje** | Korisnik prilikom pregledavanja različitih lista podataka kao što su liste korisnika, moderatora, organizatora, zahtjeva, svih događaja, filtriranih događaja, korisnika na događaju te lista događaja od odabranog organizatora može odabrati opciju "Spremi kao PDF". Odabirom opcije "Spremi kao PDF" trenutna lista sa njezinim podacima se sprema u formatu PDF-a. 
+**Način provjere** | Korisnik odlazi na listu željenih podataka i odabire opciju "Spremi kao PDF". Zatim se prikazuje dialog sa 2 gumba "Spremi" i "Odustani". Pritiskom na gumb "Spremi" podaci se spreme i pojave na računalu u PDF formatu kojeg korisnik može otvoriti. Pritiskom na gumb "Odustani" zatvara se dialog i ne spremaju se podaci.
+**Prioritet [1-5]** | 1
 **Izvor** | Članovi tima
 
 _Autor: Sebastijan Vinko_
