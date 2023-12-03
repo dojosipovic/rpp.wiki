@@ -241,6 +241,28 @@ _Autor: Sebastijan Vinko_
 # 6. Dizajn softverskog sustava
 ## 6.# Funckionalnost 00
 
+## 6.1 Funckionalnost 01 - Upravljanje korisničkim računom
+
+### 6.1.1 Dijagram slučaja korištenja
+![FO1 - diagram slučaja korištenja](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/0b0506e6e5ecaf4ba54b2e0508cc303824f5d5f1/Documentation/Karlo%20Mikec%20-%20dijagrami/Use%20Case/F01%20I%20F08%20UseCase.drawio.png)
+
+_Autor: Karlo Mikec_
+### 6.1.2 Dijagram aktivnosti
+![FO1 - diagram aktivnosti](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/0b0506e6e5ecaf4ba54b2e0508cc303824f5d5f1/Documentation/Karlo%20Mikec%20-%20dijagrami/Dijagram%20aktivnosti/F01%20-%20dijagram%20aktivnosti.png)
+
+_Autor: Karlo Mikec_
+
+### 6.1.3 Dijagram klasa
+![FO1 - diagram klasa]()
+
+_Author: Karlo Mikec_
+
+### 6.1.4 ERA model
+![FO1 - ERA model](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/0b0506e6e5ecaf4ba54b2e0508cc303824f5d5f1/Documentation/Karlo%20Mikec%20-%20dijagrami/Era%20model/FO1%20i%20F08%20ERA.png)
+
+_Author: Karlo Mikec_
+
+
 ## 6.4 Funckionalnost 04 - Nadziranje zajednice
 
 ### 6.4.1 Dijagram slučaja korištenja
@@ -294,6 +316,48 @@ _Autor: Sebastijan Vinko_
 
 _Autor: Sebastijan Vinko_
 ### 6.7.4 Era model
-![F07 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F07/F07%20-%20era%20model.png)
+![F07 - era model](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F07/F07%20-%20era%20model.png)
 
 _Autor: Sebastijan Vinko_
+
+## 6.8 Funckionalnost 08 - Mogućnost izmjena tema aplikacije (tamna/svijetla) i jezika (hrvatski/engleski)
+### 6.8.1 Dijagram slučaja korištenja
+![F08 - Dijagram slučaja korištenja](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/0b0506e6e5ecaf4ba54b2e0508cc303824f5d5f1/Documentation/Karlo%20Mikec%20-%20dijagrami/Use%20Case/F01%20I%20F08%20UseCase.drawio.png)
+
+_Autor: Karlo Mikec_
+
+### 6.8.2 Dijagram aktivnosti
+![F08 - Dijagram aktivnosti](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/0b0506e6e5ecaf4ba54b2e0508cc303824f5d5f1/Documentation/Karlo%20Mikec%20-%20dijagrami/Dijagram%20aktivnosti/F08%20-%20dijagram%20aktivnosti.png)
+
+_Autor: Karlo Mikec_
+
+### 6.8.3 Dijagram klasa
+![F08 - Dijagram klasa]()
+
+_Autor: Karlo Mikec_
+
+### 6.8.4 ERA model
+![F08 - Era model](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/e708867fa71b7c47300543b8d79d496ceee0030d/Documentation/Karlo%20Mikec%20-%20dijagrami/Era%20model/FO1%20i%20F08%20ERA.png)
+
+_Autor: Karlo Mikec_
+
+## 6.9 Funckionalnost 09 - Upravljanje kategorijama
+### 6.9.1 Dijagram slučaja korištenja
+![F09 - Dijagram slučaja korištenja](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/e708867fa71b7c47300543b8d79d496ceee0030d/Documentation/Karlo%20Mikec%20-%20dijagrami/Use%20Case/F09%20UseCase.drawio.png)
+
+_Autor: Karlo Mikec_
+
+### 6.9.2 Dijagram aktivnosti
+![F09 - Dijagram aktivnosti](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/e708867fa71b7c47300543b8d79d496ceee0030d/Documentation/Karlo%20Mikec%20-%20dijagrami/Dijagram%20aktivnosti/F09%20-%20dijagram%20aktivnosti.png)
+
+_Autor: Karlo Mikec_
+
+### 6.9.3 Dijagram klasa
+![F09 - Dijagram klasa]()
+
+_Autor: Karlo Mikec_
+
+### 6.9.4 ERA model
+![F09 - Era model](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/e708867fa71b7c47300543b8d79d496ceee0030d/Documentation/Karlo%20Mikec%20-%20dijagrami/Era%20model/FO9%20ERA.png)
+
+_Autor: Karlo Mikec_
