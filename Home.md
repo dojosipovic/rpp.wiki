@@ -62,6 +62,10 @@ Ponuda naručitelju: [Ponuda naručitelju PDF](https://github.com/foivz/rpp23-pr
 ## 5.2 Općeniti opis
 ### 5.2.1 Perspektiva proizvoda
 ### 5.2.2 Funkcije proizvoda
+Programsko rješenje EventBuddy imati će sljedeće funkcije:
+ - Pregledavanje događaja _(Autor: Dominik Josipović)_
+ - Izbacivanje sudionika s događaja te obustavljanje događaja _(Autor: Dominik Josipović)_
+ - Izmjena podataka događaja _(Autor: Dominik Josipović)_
 ### 5.2.3 Karakteristike korisnika
 ### 5.2.4 Ograničenja
 ### 5.2.5 Pretpostavke i ovisnosti
