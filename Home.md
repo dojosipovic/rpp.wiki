@@ -240,3 +240,26 @@ _Autor: Sebastijan Vinko_
 
 # 6. Dizajn softverskog sustava
 ## 6.# Funckionalnost 00
+
+## 6.4 Funckionalnost 04 - Nadziranje zajednice
+
+### 6.4.1 Dijagram slučaja korištenja
+![F04 - dijagram slučaja korištenja](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F04/F04%20-%20usecase%20dijagram.png)
+
+_Autor: Sebastijan Vinko_
+### 6.4.2 Dijagram aktivnosti
+![F04 - dijagram aktivnosti](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F04/F04%20-%20dijagram%20aktivnosti.png)
+
+_Autor: Sebastijan Vinko_
+### 6.4.3 Dijagram klasa
+![F04 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F04/F04%20-%20dijagram%20klasa.png)
+
+_Autor: Sebastijan Vinko_
+### 6.4.4 Era model
+![F04 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F04/F04-%20era%20model.png)
+
+_Autor: Sebastijan Vinko_
+
+
+
+
