@@ -317,7 +317,9 @@ _Autor: Sebastijan Vinko_
 
 _Autor: Sebastijan Vinko_
 
-![Era model]()
+![Era model](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/ERA%20model.jpg)
+
+_Autor: Dominik Josipović_
 
 ## 6.1 Funckionalnost 01 - Upravljanje korisničkim računom
 
