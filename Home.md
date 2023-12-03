@@ -58,6 +58,8 @@ _Autor: [Karlo Mikec]_
 # 5. Speficikacija korisničkih/softverskih zahtjeva
 ![Struktura](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/eventbuddy%20skice/eventbuddy_arch.png)
 
+_Autor: Dominik Josipović_
+
 ## 5.1 Uvod
 ### 5.1.1 Svrha
 Ovaj dokument sadrži  potpunu specifikaciju zahtjeva Event Buddy aplikacije. Dokument je prvenstveno namijenjen korisnicima aplikacije, prvenstveno korisnicima koji će obnašati ulogu administratora i moderatora, dok uvelike je i glavna okosnica programerima i arhitektima softvera koji prema svim kreiranim zahtjevima moraju osmisliti kako uspješno implementirati ovaj softver. Testerima će biti od velike pomoći kod testiranja softvera, da li ispunjava sve korisničke zahtjeve i da li postoje značajna odstupanja od propisanih normi.
