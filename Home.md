@@ -128,13 +128,6 @@ _Nije planirano da programsko rješenje prati zakonske promjene koje su u domenu
 _Autor: Dominik Josipović_
 ### 5.2.6 Ostalo
 ## 5.3 Funkcionalni zahtjevi
-Identifikator|F0
-:--------    |:--------
-**Zahtjev** | 
-**Obrazloženje** | 
-**Način provjere** | 
-**Prioritet [1-5]** | 
-**Izvor** | Članovi tima
 
 Identifikator|F1
 :--------    |:--------
