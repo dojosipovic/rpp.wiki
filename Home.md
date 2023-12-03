@@ -74,9 +74,6 @@ Ideja rješenja ovog problema nastala je uvođenjem dvije uloge: Admin i Moderat
 
 _Autor: [Karlo Mikec]_
 
-### 5.1.3 Definicije, akronimi, skraćenice
-### 5.1.4 Reference
-### 5.1.5 Struktura dokumenta
 ## 5.2 Općeniti opis
 ### 5.2.1 Perspektiva proizvoda
 Event Buddy je programsko rješenje koje dolazi u obliku mobilne i desktop aplikacije. Mobilna aplikacija obrađena je u sklopu kolegija Razvoj aplikacija za mobilne i pametne uređaje, dok se ova dokumentacija fokusira na razvoju desktop aplikacije. Sustav koristi jednu zajedničku bazu podataka s kojom komuniciraju mobilna i desktop aplikacija. Softversko rješenje omogućuje svim korisnicima da pregledavaju objave. Moderator ima nešto veće ovlasti i njegova uloga je da pregleda objavu, može ju izmijeniti i učiniti nedostupnom za korisnike ukoliko objava krši neko od pravila. Admin ima apsolutne ovlasti, vidi popis svih korisnika aplikacije, može brisati i mijenajti objave te može uklanjati korisnike iz aplikacije.
@@ -236,9 +233,6 @@ Funkcionalnost F08 predstavlja ključnu značajku programa Event Buddy koja omog
 Osim toga, ova funkcionalnost također omogućuje promjenu teme sučelja između "Svijetle" i "Tamne" opcije. Ova prilagodljivost izgleda pridonosi udobnosti korisnika, posebno s obzirom na smanjenje naprezanja očiju. Korisnici mogu odabrati temu prema vlastitim preferencijama ili uvjetima okoline u kojima koriste aplikaciju.
 
 _Autor: Sebastijan Vinko_
-### 5.4.3 Performanse softvera
-### 5.4.4 Izvođenje softvera i okruženje
-### 5.4.5 Sigurnost i privatnost
 
 ## 5.5 Skice zaslona
 
