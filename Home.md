@@ -168,6 +168,11 @@ _Autor: Sebastijan Vinko_
  - NF02 - Sustav će pratiti formalan stil grafičkog sučelja. (Metrika: analiza grafičkog sučelja aplikacije)
  - NF03 - Sustav će ponuditi mehanizme koji će smanjiti mogućnost grešaka prilikom odabira (Metrika: korištenje padajućih izbornika)
 ### 5.4.2 Upotrebljivost softvera
+Funkcionalnost F08 predstavlja ključnu značajku programa Event Buddy koja omogućuje podršku za dva jezika, "Hrvatski" i "Engleski", čime se proširuje dostupnost aplikacije na različite korisničke skupine. Višejezičnost pojačava pristupačnost i korisničko iskustvo, omogućavajući korisnicima da biraju jezik koji im najbolje odgovara.
+
+Osim toga, ova funkcionalnost također omogućuje promjenu teme sučelja između "Svijetle" i "Tamne" opcije. Ova prilagodljivost izgleda pridonosi udobnosti korisnika, posebno s obzirom na smanjenje naprezanja očiju. Korisnici mogu odabrati temu prema vlastitim preferencijama ili uvjetima okoline u kojima koriste aplikaciju.
+
+_Autor: Sebastijan Vinko_
 ### 5.4.3 Performanse softvera
 ### 5.4.4 Izvođenje softvera i okruženje
 ### 5.4.5 Sigurnost i privatnost
