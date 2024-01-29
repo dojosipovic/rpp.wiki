@@ -20,6 +20,10 @@ Za odabranu metodiku razvoja faznog pristupa u razvoju ove desktop aplikacije od
 _Autor: Dominik Josipović_
 
 ## 3.2. Terminski plan projekta
+Terminski plan projekta napravljen je u Github Projects na ovom repozitoriju. Istječak plana projekta:
+![image](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/assets/126573734/cec38ea8-6879-45a2-9147-7b767e48fc0e)
+_Autor: Dominik Josipović_
+
 ## 3.3. Zaduženja članova tima
 Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime | Zaduženja
 ------------  | ------------------- | ----- | --------------------- | ---------------------
