@@ -391,7 +391,7 @@ _Autor: Sebastijan Vinko_
 
 _Autor: Sebastijan Vinko_
 ### 6.4.3 Dijagram klasa
-![F04 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F04/F04%20-%20dijagram%20klasa.png)
+![F04 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F04/FO4%20-%20dijagram%20klasa.png)
 
 _Autor: Sebastijan Vinko_
 ### 6.4.4 Era model
@@ -430,7 +430,7 @@ _Autor: Sebastijan Vinko_
 
 _Autor: Sebastijan Vinko_
 ### 6.6.3 Dijagram klasa
-![F06 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F06/F06%20-%20dijagram%20klasa.png)
+![F06 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F06/FO6%20-%20dijagram%20klasa.png)
 
 _Autor: Sebastijan Vinko_
 ### 6.6.4 Era model
@@ -449,7 +449,7 @@ _Autor: Sebastijan Vinko_
 
 _Autor: Sebastijan Vinko_
 ### 6.7.3 Dijagram klasa
-![F07 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/master-docs/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F07/F07-dijagram%20klasa.png)
+![F07 - dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/be47d695cd957c10e2fa9687bd05b04c193943b7/Documentation/Sebastijan%20Vinko%20-%20dijagrami/F07/FO7%20-%20dijagram%20klasa.png)
 
 _Autor: Sebastijan Vinko_
 ### 6.7.4 Era model
