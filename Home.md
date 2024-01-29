@@ -333,7 +333,7 @@ _Autor: Karlo Mikec_
 _Autor: Karlo Mikec_
 
 ### 6.1.3 Dijagram klasa
-![FO1 - diagram klasa]()
+![FO1 - diagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/98099204797b7e50874e6fe638453fd0c209be85/Documentation/Karlo%20Mikec%20-%20dijagrami/Dijagram%20klasa/F01%20-%20Upravljanje%20korisni%C4%8Dkim%20ra%C4%8Dunom.jpg)
 
 _Author: Karlo Mikec_
 
@@ -469,7 +469,7 @@ _Autor: Karlo Mikec_
 _Autor: Karlo Mikec_
 
 ### 6.8.3 Dijagram klasa
-![F08 - Dijagram klasa]()
+![F08 - Dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/c93e7fa7bb2f8b83f2bbac55126a8efe5a1432fc/Documentation/Karlo%20Mikec%20-%20dijagrami/Dijagram%20klasa/F08%20-%20Mogu%C4%87nost%20izmjena%20tema%20aplikacije%20i%20jezika.jpg)
 
 _Autor: Karlo Mikec_
 
@@ -490,7 +490,7 @@ _Autor: Karlo Mikec_
 _Autor: Karlo Mikec_
 
 ### 6.9.3 Dijagram klasa
-![F09 - Dijagram klasa]()
+![F09 - Dijagram klasa](https://github.com/foivz/rpp23-project-djosipovi21-svinko21-kmikec20/blob/c93e7fa7bb2f8b83f2bbac55126a8efe5a1432fc/Documentation/Karlo%20Mikec%20-%20dijagrami/Dijagram%20klasa/F09%20-%20Upravljanje%20kategorijama.jpg)
 
 _Autor: Karlo Mikec_
 
